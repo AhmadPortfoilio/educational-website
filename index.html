@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Zyntaris Institute | A Better Future Starts With Good Education</title>
+<meta name="claude:search" content="One-page website for Zyntaris Institute of Technology, an IT training center. Visitors see a hero with books and a graduation cap, browse a course carousel (Data Science, Cyber Security, Web Development, Machine Learning, Python), read about the institute and send an enquiry. Light blue, white and deep blue design styled after a tutoring-center site.">
+<meta name="description" content="Zyntaris Institute of Technology offers Data Science, Cyber Security, Web Development, Machine Learning and Python courses. Send an enquiry today.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="progress" id="progress"></div>
+
+<header class="header">
+  <div class="container header__inner">
+    <a href="#home" class="logo" aria-label="Zyntaris Institute home">
+      <svg viewBox="0 0 44 34" width="40" height="31" aria-hidden="true"><polygon points="22,2 42,11 22,20 2,11" fill="#0b4f87"/><path d="M10 16v9c0 4.5 24 4.5 24 0v-9l-12 5.5z" fill="#0b4f87"/><path d="M39 12v12" stroke="#f5b301" stroke-width="2.2" stroke-linecap="round"/></svg>
+      <span>Zyntaris</span>
+    </a>
+    <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav">
+      <a href="#home">Home</a>
+      <a href="#programs">Programs</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<aside class="dock" aria-label="Quick contact">
+  <a href="#contact" aria-label="Enquire"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg></a>
+  <a href="tel:+923001234567" aria-label="Call us"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg></a>
+</aside>
+
+<main>
+<section id="home" class="hero">
+  <svg class="hero-shapes" viewBox="0 0 600 500" preserveAspectRatio="none" aria-hidden="true"><path d="M0 500V260C80 200 140 120 230 150C320 180 360 60 470 90C530 105 570 70 600 40V500Z" fill="#dce3ed"/><path d="M120 500V320C200 270 260 300 340 240C430 175 520 220 600 150V500Z" fill="#e9eef5"/></svg>
+  <svg class="doodle d-globe" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="14"/><path d="M6 20h28M20 6c6 6 6 22 0 28M20 6c-6 6-6 22 0 28"/></svg>
+  <div class="container hero__inner">
+    <div class="hero__text">
+      <h1>A better future starts with good education.</h1>
+      <p class="sub">Zyntaris Institute of Technology is a highly qualified IT training center preparing students for tomorrow's tech careers.</p>
+      <div class="btns">
+        <a href="#programs" class="btn btn--blue">Our Courses</a>
+        <a href="#contact" class="btn btn--line">Enquire Now</a>
+      </div>
+    </div>
+    <div class="hero__img" id="heroimg" aria-hidden="true"><img src="books.webp" width="479" height="573" alt=""></div>
+  </div>
+  <svg class="wave wave--back" viewBox="0 0 1440 140" preserveAspectRatio="none" aria-hidden="true"><path d="M0,60 C260,10 520,120 820,70 C1100,25 1300,90 1440,50 V140 H0Z" fill="#fff" fill-opacity=".55"/></svg>
+  <svg class="wave" viewBox="0 0 1440 140" preserveAspectRatio="none" aria-hidden="true"><path d="M0,90 C240,140 500,40 800,85 C1080,125 1280,60 1440,100 V140 H0Z" fill="#fff"/></svg>
+</section>
+
+<section id="programs" class="section">
+  <svg class="doodle d-note" viewBox="0 0 40 40" aria-hidden="true"><g transform="rotate(12 20 20)"><rect x="8" y="6" width="24" height="28" rx="2"/><path d="M14 14h12M14 20h12M14 26h8"/></g></svg>
+  <div class="container">
+    <div class="center reveal">
+      <p class="label">Programs</p>
+      <h2>Great Teachers Make Great Techies.</h2>
+    </div>
+    <div class="carousel reveal">
+      <button class="arrow arrow--prev" id="prev" aria-label="Previous courses"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <div class="track" id="courses" tabindex="0">
+        
+        <article class="card c1 active"><h3>Data Science</h3><p>Analyze data, build dashboards and turn numbers into smart decisions.</p><a href="#contact">View Details <span>→</span></a></article>
+        <article class="card c2"><h3>Cybersecurity</h3><p>Ethical hacking, network defense and protecting data from threats.</p><a href="#contact">View Details <span>→</span></a></article>
+        <article class="card c3"><h3>Web Development</h3><p>Build fast, modern websites with HTML, CSS and JavaScript.</p><a href="#contact">View Details <span>→</span></a></article>
+        <article class="card c4"><h3>Python Programming</h3><p>From the basics to real-world automation and applications.</p><a href="#contact">View Details <span>→</span></a></article>
+        <article class="card c5"><h3>Cloud Computing</h3><p>Deploy and scale apps on AWS, Azure and modern cloud platforms.</p><a href="#contact">View Details <span>→</span></a></article>
+        <article class="card c6"><h3>Machine Learning</h3><p>Train models and build smart, AI-powered systems from scratch.</p><a href="#contact">View Details <span>→</span></a></article>
+        <article class="card c7"><h3>Blockchain Development</h3><p>Build secure smart contracts and decentralized applications.</p><a href="#contact">View Details <span>→</span></a></article>
+            </div>
+      <button class="arrow arrow--next" id="next" aria-label="Next courses"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+    <div class="center more reveal"><button type="button" class="btn btn--blue" id="more">Other Courses</button></div>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <svg class="doodle d-scissors" viewBox="0 0 40 40" aria-hidden="true"><circle cx="10" cy="31" r="4"/><circle cx="30" cy="31" r="4"/><path d="M12 28L30 6M28 28L10 6"/></svg>
+  <svg class="doodle d-brush" viewBox="0 0 40 40" aria-hidden="true"><path d="M8 33l6-6M14 27L28 11a3 3 0 014 4L18 31z"/></svg>
+  <div class="container about">
+    <div class="reveal">
+      <p class="label">About us</p>
+      <h2>A better future starts with good education.</h2>
+      <p>Zyntaris Institute wants to see you accomplish your dreams. Our major goal is to maximize your educational success, and we always believe that the pursuit of higher education is the most valuable.</p>
+      <p>We guarantee the quality of teaching and learning. Our instructors are experienced, highly trained professionals, and our courses are designed in a goal-oriented way because we put your success as our priority.</p>
+      <p>Don't believe our word right away! The success of our students shows everything.</p>
+    </div>
+    <div class="feats reveal">
+      <div class="pill" style="--x:.38;--y:0px"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg></i><span>Expert Teachers</span></div>
+      <div class="pill" style="--x:0;--y:92px"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z"/><path d="M9 14l2 2 4-4"/></svg></i><span>High Test Scores</span></div>
+      <div class="pill" style="--x:.78;--y:184px"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5"/><path d="M8.5 13.5L7 21l5-3 5 3-1.5-7.5"/></svg></i><span>Friendly Pricing</span></div>
+      <div class="pill" style="--x:.2;--y:276px"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 10-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></i><span>Best Location</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section section--soft">
+  <div class="container contact">
+    <div class="reveal">
+      <p class="label">Contact</p>
+      <h2>Send Us an Enquiry</h2>
+      <p class="lead">Fill in the form and our team will get back to you soon.</p>
+      <ul class="info reveal">
+          <li><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 10-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span>123 Knowledge Avenue, Rawalpindi, Pakistan</span></li>
+          <li><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg></span><span><a href="tel:+923001234567">+92 300 1234567</a></span></li>
+          <li><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span><a href="mailto:info@zyntaris.example">info@zyntaris.example</a></span></li>
+        </ul>
+    </div>
+    <form id="form" class="form reveal" novalidate>
+          <div class="field"><label for="name">Full Name *</label><input id="name" name="name" type="text" autocomplete="name"><small class="err" id="name-err"></small></div>
+          <div class="field"><label for="email">Email *</label><input id="email" name="email" type="email" autocomplete="email"><small class="err" id="email-err"></small></div>
+          <div class="field"><label for="phone">Phone *</label><input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel"><small class="err" id="phone-err"></small></div>
+          <div class="field"><label for="program">Program of Interest *</label><select id="program" name="program"><option value="">Select a program</option></select><small class="err" id="program-err"></small></div>
+          <div class="field"><label for="message">Message</label><textarea id="message" name="message" rows="4"></textarea></div>
+          <button type="submit" class="btn btn--blue" id="submit">Send Enquiry</button>
+          <p class="status" id="status" role="status" aria-live="polite"></p>
+        </form>
+  </div>
+</section>
+
+<section id="gallery" class="section section--tight">
+  <div class="container">
+    <div class="panel">
+      <svg class="doodle d-flask" viewBox="0 0 40 40" aria-hidden="true"><path d="M16 6h8M18 6v10L8 32a2 2 0 002 3h20a2 2 0 002-3L22 16V6M12 26h16"/></svg>
+      <div class="panel__head reveal">
+        <p class="label">Gallery</p>
+        <h2>Great teachers make great students.</h2>
+        <p class="tagline">Dream &nbsp;|&nbsp; Plan &nbsp;|&nbsp; Fly</p>
+      </div>
+      <div class="gal reveal"><div class="gcol"><figure><img src="books.webp" width="264" height="212" loading="lazy" alt="Students learning at Zyntaris Institute"></figure><figure><img src="books.webp" width="264" height="208" loading="lazy" alt="Students learning at Zyntaris Institute"></figure></div><div class="gcol"><figure><img src="books.webp" width="264" height="164" loading="lazy" alt="Students learning at Zyntaris Institute"></figure><figure><img src="books.webp" width="262" height="324" loading="lazy" alt="Students learning at Zyntaris Institute"></figure></div><div class="gcol"><figure><img src="books.webp" width="262" height="212" loading="lazy" alt="Students learning at Zyntaris Institute"></figure><figure><img src="books.webp" width="264" height="166" loading="lazy" alt="Students learning at Zyntaris Institute"></figure></div><div class="gcol"><figure><img src="books.webp" width="266" height="364" loading="lazy" alt="Students learning at Zyntaris Institute"></figure><figure><img src="books.webp" width="262" height="126" loading="lazy" alt="Students learning at Zyntaris Institute"></figure></div></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">© 2026 Zyntaris Institute of Technology. All rights reserved.</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
